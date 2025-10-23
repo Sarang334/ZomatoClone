@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="popup">
+        <div id="menu">
+            <div id="head"> <p>Filters</p> <div id="close"><img src="./images/close.png"></div> </div>
+            <div id="options">
+                <div><label><input type="radio" name="filter" value="rating" checked> Rating: High to Low</label></div>
+                <div><label><input type="radio" name="filter" value="costLH" > Cost: Low to High</label></div>
+                <div><label><input type="radio" name="filter" value="costHL" > Cost: High to Low</label></div>
+                <div><label><input type="radio" name="filter" value="distance" > Distance</label></div>
+            </div>
+            <div id="final">
+                <button>Clear all</button>
+                <button id="apply">Apply</button>
+            </div>
+        </div>
+    </div>
+    <header>
+        <button id="filterButton"><img src="./images/adjust.png">Filters</button>
+        <button id="ratingFilter">Rating: 4.5+</button>
+        <button id="alcoholFilter">Serves Alcohol</button>
+        <button id="statusFilter">Open Now</button>
+    </header>
+    <div id="container">
+        <!-- <div class="card">
+            <div class="cardImage"><img src="./images/1.avif"></div>
+            <div class="nameRating">
+                <p>Sunset Grille</p>
+                <div class="rating"><p>4.8 ★</p></div>
+            </div>
+            <div class="addressPrice"> <p>840 Hickory Ln, Minneapolis, MN 55401</p>  <p>&#8377;200</p>  </div>
+            <div class="statusdistance"> <p>Open Currently</p> <p>7.9 km</p> </div>
+        </div> -->
+        
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>

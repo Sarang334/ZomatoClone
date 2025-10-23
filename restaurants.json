@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "Spice Symphony",
+    "image": "./images/8.avif",
+    "rating": 2.3,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 0.2,
+    "price": 7900,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Fusion Fiesta",
+    "image": "./images/1.avif",
+    "rating": 4.6,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 6.1,
+    "price": 3900,
+    "address": "321 Sunset Blvd, Miami, FL 33101"
+  },
+  {
+    "name": "Salt & Ember",
+    "image": "./images/7.avif",
+    "rating": 1.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 1.5,
+    "price": 5000,
+    "address": "875 Meadow Ct, New Orleans, LA 70112"
+  },
+  {
+    "name": "Salt & Ember",
+    "image": "./images/7.avif",
+    "rating": 3.6,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 6.8,
+    "price": 7800,
+    "address": "583 Juniper Way, Indianapolis, IN 46201"
+  },
+  {
+    "name": "The Melting Pot",
+    "image": "./images/6.avif",
+    "rating": 1.2,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 1,
+    "price": 4200,
+    "address": "123 Maple St, New York, NY 10001"
+  },
+  {
+    "name": "Lavender Lounge",
+    "image": "./images/2.avif",
+    "rating": 1,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 2.7,
+    "price": 5600,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Spice Symphony",
+    "image": "./images/3.avif",
+    "rating": 3,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 7.4,
+    "price": 4500,
+    "address": "321 Sunset Blvd, Miami, FL 33101"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/11.avif",
+    "rating": 1.3,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 7.2,
+    "price": 1100,
+    "address": "128 Bayview Ave, Tampa, FL 33601"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/8.avif",
+    "rating": 2.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 5.8,
+    "price": 9300,
+    "address": "219 Ash St, Boston, MA 02101"
+  },
+  {
+    "name": "Nom Nom Nook",
+    "image": "./images/6.avif",
+    "rating": 1.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 6.8,
+    "price": 700,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/12.avif",
+    "rating": 0.8,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 4,
+    "price": 1200,
+    "address": "921 Vineyard Blvd, Honolulu, HI 96801"
+  },
+  {
+    "name": "Grill & Chill",
+    "image": "./images/7.avif",
+    "rating": 3.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 7.2,
+    "price": 2500,
+    "address": "583 Juniper Way, Indianapolis, IN 46201"
+  },
+  {
+    "name": "The Hungry Fork",
+    "image": "./images/7.avif",
+    "rating": 4.9,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 8.3,
+    "price": 1800,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Salt & Ember",
+    "image": "./images/12.avif",
+    "rating": 2.2,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 7.6,
+    "price": 2800,
+    "address": "753 Palm Ave, San Diego, CA 92101"
+  },
+  {
+    "name": "The Rustic Table",
+    "image": "./images/7.avif",
+    "rating": 1.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.2,
+    "price": 8000,
+    "address": "764 Harbor St, Baltimore, MD 21201"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/11.avif",
+    "rating": 3.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.6,
+    "price": 4900,
+    "address": "147 Magnolia Blvd, Phoenix, AZ 85001"
+  },
+  {
+    "name": "The Rustic Table",
+    "image": "./images/12.avif",
+    "rating": 4.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 4.3,
+    "price": 800,
+    "address": "911 Cypress Rd, Las Vegas, NV 89101"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/7.avif",
+    "rating": 2,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 5.7,
+    "price": 8200,
+    "address": "764 Harbor St, Baltimore, MD 21201"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/3.avif",
+    "rating": 3.9,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.6,
+    "price": 2600,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "The Daily Dish",
+    "image": "./images/4.avif",
+    "rating": 2.8,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.6,
+    "price": 4200,
+    "address": "753 Palm Ave, San Diego, CA 92101"
+  },
+  {
+    "name": "Lavender Lounge",
+    "image": "./images/8.avif",
+    "rating": 3.5,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 8.4,
+    "price": 3100,
+    "address": "987 Pine Ln, San Francisco, CA 94101"
+  },
+  {
+    "name": "Olive Tree Eatery",
+    "image": "./images/5.avif",
+    "rating": 4.1,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 4.9,
+    "price": 7500,
+    "address": "579 Oakwood Ave, Atlanta, GA 30301"
+  },
+  {
+    "name": "Whisk & Ladle",
+    "image": "./images/10.avif",
+    "rating": 2.6,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 3.1,
+    "price": 2800,
+    "address": "417 Parkside Ave, Detroit, MI 48201"
+  },
+  {
+    "name": "Sunset Grille",
+    "image": "./images/4.avif",
+    "rating": 3.3,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 9.6,
+    "price": 200,
+    "address": "921 Vineyard Blvd, Honolulu, HI 96801"
+  },
+  {
+    "name": "Harvest Moon Cafe",
+    "image": "./images/12.avif",
+    "rating": 0.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.9,
+    "price": 5200,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/4.avif",
+    "rating": 2.4,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 0.8,
+    "price": 2300,
+    "address": "321 Sunset Blvd, Miami, FL 33101"
+  },
+  {
+    "name": "Urban Bites",
+    "image": "./images/4.avif",
+    "rating": 3.8,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 0.9,
+    "price": 8000,
+    "address": "312 Ivy Ln, Kansas City, MO 64101"
+  },
+  {
+    "name": "Forkful of Flavor",
+    "image": "./images/6.avif",
+    "rating": 4.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.4,
+    "price": 7500,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Sunset Grille",
+    "image": "./images/5.avif",
+    "rating": 3.1,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 5.8,
+    "price": 2700,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "Midnight Munchies",
+    "image": "./images/12.avif",
+    "rating": 1.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 3.1,
+    "price": 400,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Harvest Moon Cafe",
+    "image": "./images/9.avif",
+    "rating": 0.2,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 7.2,
+    "price": 1100,
+    "address": "753 Palm Ave, San Diego, CA 92101"
+  },
+  {
+    "name": "The Melting Pot",
+    "image": "./images/7.avif",
+    "rating": 4.9,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 3.7,
+    "price": 1700,
+    "address": "246 Birch Way, Denver, CO 80201"
+  },
+  {
+    "name": "Forkful of Flavor",
+    "image": "./images/9.avif",
+    "rating": 1.8,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 6.7,
+    "price": 4900,
+    "address": "312 Ivy Ln, Kansas City, MO 64101"
+  },
+  {
+    "name": "Whisk & Ladle",
+    "image": "./images/2.avif",
+    "rating": 1.3,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.3,
+    "price": 1400,
+    "address": "147 Magnolia Blvd, Phoenix, AZ 85001"
+  },
+  {
+    "name": "Spice Symphony",
+    "image": "./images/2.avif",
+    "rating": 1.6,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 4.6,
+    "price": 6000,
+    "address": "864 Spruce St, Portland, OR 97201"
+  },
+  {
+    "name": "Salt & Ember",
+    "image": "./images/11.avif",
+    "rating": 3.2,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 0.2,
+    "price": 9400,
+    "address": "417 Parkside Ave, Detroit, MI 48201"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/12.avif",
+    "rating": 2.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.3,
+    "price": 2900,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Olive Tree Eatery",
+    "image": "./images/10.avif",
+    "rating": 1.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 8.7,
+    "price": 800,
+    "address": "658 Sycamore St, Milwaukee, WI 53201"
+  },
+  {
+    "name": "Nom Nom Nook",
+    "image": "./images/9.avif",
+    "rating": 1.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 7.4,
+    "price": 7200,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "The Crispy Catch",
+    "image": "./images/6.avif",
+    "rating": 2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.3,
+    "price": 500,
+    "address": "302 Willow Dr, Nashville, TN 37201"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/11.avif",
+    "rating": 2.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.7,
+    "price": 1400,
+    "address": "921 Vineyard Blvd, Honolulu, HI 96801"
+  },
+  {
+    "name": "Fusion Fiesta",
+    "image": "./images/1.avif",
+    "rating": 0.3,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 6.1,
+    "price": 6900,
+    "address": "135 Cedar Ct, Seattle, WA 98101"
+  },
+  {
+    "name": "Fire & Ice BBQ",
+    "image": "./images/10.avif",
+    "rating": 4.2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 3.1,
+    "price": 1500,
+    "address": "864 Spruce St, Portland, OR 97201"
+  },
+  {
+    "name": "The Crispy Catch",
+    "image": "./images/7.avif",
+    "rating": 2,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 1.7,
+    "price": 8700,
+    "address": "987 Pine Ln, San Francisco, CA 94101"
+  },
+  {
+    "name": "Crave Kitchen",
+    "image": "./images/11.avif",
+    "rating": 2.6,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 8.8,
+    "price": 8600,
+    "address": "456 Ocean Ave, Los Angeles, CA 90001"
+  },
+  {
+    "name": "The Golden Spoon",
+    "image": "./images/3.avif",
+    "rating": 0.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 10,
+    "price": 5400,
+    "address": "840 Hickory Ln, Minneapolis, MN 55401"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/2.avif",
+    "rating": 3.8,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 0,
+    "price": 9900,
+    "address": "753 Palm Ave, San Diego, CA 92101"
+  },
+  {
+    "name": "The Crispy Catch",
+    "image": "./images/8.avif",
+    "rating": 2.3,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 9.5,
+    "price": 7200,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Olive Tree Eatery",
+    "image": "./images/9.avif",
+    "rating": 4.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.1,
+    "price": 9300,
+    "address": "302 Willow Dr, Nashville, TN 37201"
+  },
+  {
+    "name": "Harvest Moon Cafe",
+    "image": "./images/11.avif",
+    "rating": 1.5,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 0.5,
+    "price": 600,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "Lavender Lounge",
+    "image": "./images/10.avif",
+    "rating": 2.9,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 7,
+    "price": 200,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "Taste of Tuscany",
+    "image": "./images/5.avif",
+    "rating": 1.4,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 9.4,
+    "price": 3300,
+    "address": "921 Vineyard Blvd, Honolulu, HI 96801"
+  },
+  {
+    "name": "Spice Symphony",
+    "image": "./images/1.avif",
+    "rating": 2.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 4.6,
+    "price": 4400,
+    "address": "147 Magnolia Blvd, Phoenix, AZ 85001"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/6.avif",
+    "rating": 3.9,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 7.4,
+    "price": 2600,
+    "address": "638 Chestnut St, Philadelphia, PA 19101"
+  },
+  {
+    "name": "Maple Street Diner",
+    "image": "./images/7.avif",
+    "rating": 1.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 5.7,
+    "price": 2900,
+    "address": "456 Ocean Ave, Los Angeles, CA 90001"
+  },
+  {
+    "name": "Urban Bites",
+    "image": "./images/5.avif",
+    "rating": 3.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.5,
+    "price": 4500,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Fire & Ice BBQ",
+    "image": "./images/8.avif",
+    "rating": 4.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 1.4,
+    "price": 5300,
+    "address": "128 Bayview Ave, Tampa, FL 33601"
+  },
+  {
+    "name": "Whisk & Ladle",
+    "image": "./images/2.avif",
+    "rating": 3.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.7,
+    "price": 100,
+    "address": "654 Riverwalk Dr, Austin, TX 73301"
+  },
+  {
+    "name": "Whisk & Ladle",
+    "image": "./images/8.avif",
+    "rating": 4.9,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 7,
+    "price": 5000,
+    "address": "789 Elm Rd, Chicago, IL 60601"
+  },
+  {
+    "name": "Crave Kitchen",
+    "image": "./images/12.avif",
+    "rating": 0.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.4,
+    "price": 4800,
+    "address": "374 Redwood Blvd, Charlotte, NC 28201"
+  },
+  {
+    "name": "The Daily Dish",
+    "image": "./images/1.avif",
+    "rating": 0.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 3.8,
+    "price": 6200,
+    "address": "911 Cypress Rd, Las Vegas, NV 89101"
+  },
+  {
+    "name": "Urban Bites",
+    "image": "./images/12.avif",
+    "rating": 4.9,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 7.6,
+    "price": 7600,
+    "address": "764 Harbor St, Baltimore, MD 21201"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/3.avif",
+    "rating": 1.1,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 8,
+    "price": 3800,
+    "address": "911 Cypress Rd, Las Vegas, NV 89101"
+  },
+  {
+    "name": "Curry & Korma",
+    "image": "./images/5.avif",
+    "rating": 3.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 10,
+    "price": 300,
+    "address": "128 Bayview Ave, Tampa, FL 33601"
+  },
+  {
+    "name": "Fire & Ice BBQ",
+    "image": "./images/8.avif",
+    "rating": 4.4,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 0.2,
+    "price": 6200,
+    "address": "388 Highland Dr, Raleigh, NC 27601"
+  },
+  {
+    "name": "Grill & Chill",
+    "image": "./images/13.avif",
+    "rating": 2.7,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 8.9,
+    "price": 8400,
+    "address": "312 Ivy Ln, Kansas City, MO 64101"
+  },
+  {
+    "name": "Peppercorn Palace",
+    "image": "./images/10.avif",
+    "rating": 1.4,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.1,
+    "price": 7000,
+    "address": "789 Elm Rd, Chicago, IL 60601"
+  },
+  {
+    "name": "The Garden Plate",
+    "image": "./images/2.avif",
+    "rating": 3.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.1,
+    "price": 0,
+    "address": "921 Vineyard Blvd, Honolulu, HI 96801"
+  },
+  {
+    "name": "Nom Nom Nook",
+    "image": "./images/6.avif",
+    "rating": 1.1,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.4,
+    "price": 9400,
+    "address": "374 Redwood Blvd, Charlotte, NC 28201"
+  },
+  {
+    "name": "Harvest Moon Cafe",
+    "image": "./images/5.avif",
+    "rating": 2.1,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 1.1,
+    "price": 1300,
+    "address": "638 Chestnut St, Philadelphia, PA 19101"
+  },
+  {
+    "name": "Peppercorn Palace",
+    "image": "./images/2.avif",
+    "rating": 2.2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 0.9,
+    "price": 8500,
+    "address": "321 Sunset Blvd, Miami, FL 33101"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/12.avif",
+    "rating": 4.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 3.4,
+    "price": 4400,
+    "address": "764 Harbor St, Baltimore, MD 21201"
+  },
+  {
+    "name": "The Garden Plate",
+    "image": "./images/4.avif",
+    "rating": 4.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 1.4,
+    "price": 8200,
+    "address": "219 Ash St, Boston, MA 02101"
+  },
+  {
+    "name": "Taste of Tuscany",
+    "image": "./images/11.avif",
+    "rating": 4.1,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 1.3,
+    "price": 4300,
+    "address": "875 Meadow Ct, New Orleans, LA 70112"
+  },
+  {
+    "name": "Nom Nom Nook",
+    "image": "./images/13.avif",
+    "rating": 1.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.3,
+    "price": 7100,
+    "address": "219 Ash St, Boston, MA 02101"
+  },
+  {
+    "name": "Taste of Tuscany",
+    "image": "./images/3.avif",
+    "rating": 2.2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.2,
+    "price": 2000,
+    "address": "312 Ivy Ln, Kansas City, MO 64101"
+  },
+  {
+    "name": "The Melting Pot",
+    "image": "./images/11.avif",
+    "rating": 2.9,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.7,
+    "price": 5400,
+    "address": "302 Willow Dr, Nashville, TN 37201"
+  },
+  {
+    "name": "Fusion Fiesta",
+    "image": "./images/3.avif",
+    "rating": 4.8,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 0.8,
+    "price": 3800,
+    "address": "128 Bayview Ave, Tampa, FL 33601"
+  },
+  {
+    "name": "Cedar & Stone",
+    "image": "./images/13.avif",
+    "rating": 1.7,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 10,
+    "price": 5100,
+    "address": "987 Pine Ln, San Francisco, CA 94101"
+  },
+  {
+    "name": "Sunset Grille",
+    "image": "./images/5.avif",
+    "rating": 4.8,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 0.3,
+    "price": 9200,
+    "address": "654 Riverwalk Dr, Austin, TX 73301"
+  },
+  {
+    "name": "Grill & Chill",
+    "image": "./images/6.avif",
+    "rating": 0.6,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 7.3,
+    "price": 500,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Bamboo Bistro",
+    "image": "./images/12.avif",
+    "rating": 3.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 7.8,
+    "price": 7600,
+    "address": "147 Magnolia Blvd, Phoenix, AZ 85001"
+  },
+  {
+    "name": "The Daily Dish",
+    "image": "./images/8.avif",
+    "rating": 0.5,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 10,
+    "price": 6200,
+    "address": "135 Cedar Ct, Seattle, WA 98101"
+  },
+  {
+    "name": "Forkful of Flavor",
+    "image": "./images/5.avif",
+    "rating": 1.5,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2,
+    "price": 9100,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Olive Tree Eatery",
+    "image": "./images/2.avif",
+    "rating": 2.2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.4,
+    "price": 5500,
+    "address": "579 Oakwood Ave, Atlanta, GA 30301"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/4.avif",
+    "rating": 3.4,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 4.3,
+    "price": 2600,
+    "address": "654 Riverwalk Dr, Austin, TX 73301"
+  },
+  {
+    "name": "The Daily Dish",
+    "image": "./images/3.avif",
+    "rating": 3.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 3.9,
+    "price": 3000,
+    "address": "840 Hickory Ln, Minneapolis, MN 55401"
+  },
+  {
+    "name": "Ocean's Delight",
+    "image": "./images/7.avif",
+    "rating": 1.5,
+    "alcoholAllowed": true,
+    "open": true,
+    "distance": 6.5,
+    "price": 6700,
+    "address": "219 Ash St, Boston, MA 02101"
+  },
+  {
+    "name": "Maple Street Diner",
+    "image": "./images/13.avif",
+    "rating": 0.6,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.2,
+    "price": 3700,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "The Crispy Catch",
+    "image": "./images/3.avif",
+    "rating": 3,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 5.5,
+    "price": 1500,
+    "address": "875 Meadow Ct, New Orleans, LA 70112"
+  },
+  {
+    "name": "The Golden Spoon",
+    "image": "./images/9.avif",
+    "rating": 0.2,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 7.2,
+    "price": 1200,
+    "address": "302 Willow Dr, Nashville, TN 37201"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/8.avif",
+    "rating": 2.9,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 7.5,
+    "price": 3000,
+    "address": "406 Dogwood Dr, Columbus, OH 43004"
+  },
+  {
+    "name": "Saffron & Sage",
+    "image": "./images/12.avif",
+    "rating": 4.6,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 3.3,
+    "price": 700,
+    "address": "135 Cedar Ct, Seattle, WA 98101"
+  },
+  {
+    "name": "Sunset Grille",
+    "image": "./images/6.avif",
+    "rating": 0.7,
+    "alcoholAllowed": true,
+    "open": false,
+    "distance": 3.9,
+    "price": 8200,
+    "address": "374 Redwood Blvd, Charlotte, NC 28201"
+  },
+  {
+    "name": "Grill & Chill",
+    "image": "./images/7.avif",
+    "rating": 0.6,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 6.6,
+    "price": 4700,
+    "address": "840 Hickory Ln, Minneapolis, MN 55401"
+  },
+  {
+    "name": "The Crispy Catch",
+    "image": "./images/10.avif",
+    "rating": 3.9,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 8,
+    "price": 3300,
+    "address": "789 Elm Rd, Chicago, IL 60601"
+  },
+  {
+    "name": "Cedar & Stone",
+    "image": "./images/12.avif",
+    "rating": 4.6,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 3.7,
+    "price": 3500,
+    "address": "658 Sycamore St, Milwaukee, WI 53201"
+  },
+  {
+    "name": "Lavender Lounge",
+    "image": "./images/6.avif",
+    "rating": 1.8,
+    "alcoholAllowed": false,
+    "open": true,
+    "distance": 2.8,
+    "price": 600,
+    "address": "128 Bayview Ave, Tampa, FL 33601"
+  },
+  {
+    "name": "Fusion Fiesta",
+    "image": "./images/9.avif",
+    "rating": 4.8,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 4.1,
+    "price": 1300,
+    "address": "143 Grove Rd, Albuquerque, NM 87101"
+  },
+  {
+    "name": "Taste of Tuscany",
+    "image": "./images/12.avif",
+    "rating": 1.4,
+    "alcoholAllowed": false,
+    "open": false,
+    "distance": 5.9,
+    "price": 8700,
+    "address": "987 Pine Ln, San Francisco, CA 94101"
+  }
+]
